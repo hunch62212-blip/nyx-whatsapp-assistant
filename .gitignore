@@ -1,0 +1,15 @@
+node_modules
+.env
+.env.secrets
+data
+backup
+auth
+context
+*.log
+.DS_Store
+
+# stray runtime state written by CLI runs without DATA_DIR
+/locations.json
+/pacing.json
+secrets/
+!secrets/README.txt

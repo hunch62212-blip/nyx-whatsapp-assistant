@@ -1,0 +1,37 @@
+{
+  "name": "nyx-whatsapp-assistant",
+  "version": "0.2.0",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch --env-file-if-exists=.env src/index.ts",
+    "start": "tsx --env-file-if-exists=.env src/index.ts",
+    "ask": "tsx --env-file-if-exists=.env src/cli.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test src/*.test.ts && node --test browser/test/*.test.mjs",
+    "start:prod": "tsx src/index.ts",
+    "sync": "tsx --env-file-if-exists=.env src/sync-cli.ts",
+    "page:dry": "tsx --env-file-if-exists=.env src/page-cli.ts",
+    "mail:dry": "tsx --env-file-if-exists=.env src/mail-cli.ts",
+    "sportsyou:dry": "tsx --env-file-if-exists=.env src/sportsyou-cli.ts",
+    "say": "node --env-file=.env scripts/say.mjs"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "latest",
+    "imapflow": "^2.12.2",
+    "mailparser": "^3.15.4",
+    "mqtt": "^5.16.1",
+    "pino": "^9.0.0",
+    "qrcode-terminal": "^0.12.0",
+    "tsx": "^4.19.0"
+  },
+  "devDependencies": {
+    "@types/mailparser": "^3.9.0",
+    "@types/node": "^22.0.0",
+    "@types/qrcode-terminal": "^0.12.2",
+    "typescript": "^5.6.0"
+  },
+  "engines": {
+    "node": ">=22.9"
+  }
+}
