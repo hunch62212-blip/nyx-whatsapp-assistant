@@ -13,3 +13,12 @@ context
 /pacing.json
 secrets/
 !secrets/README.txt
+
+# Android build output & local SDK path
+nyx-android/.gradle
+nyx-android/build
+nyx-android/app/build
+nyx-android/local.properties
+
+# personal app list, not for the public repo
+nyx-android/phone-tuneup.sh

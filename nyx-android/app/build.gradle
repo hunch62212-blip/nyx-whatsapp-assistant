@@ -1,0 +1,40 @@
+plugins {
+    id "com.android.application"
+}
+
+// Libraries, models and build output live outside iCloud. Run ./fetch-deps.sh first.
+def cache = System.getenv("NYX_ANDROID_CACHE") ?: "${System.getProperty('user.home')}/.cache/nyx-android"
+layout.buildDirectory = file("${cache}/build")
+
+android {
+    namespace "com.nyx.assistant"
+    compileSdk 35
+
+    defaultConfig {
+        applicationId "com.nyx.assistant"
+        minSdk 29
+        targetSdk 35
+        versionCode 2
+        versionName "2.0"
+        ndk { abiFilters "arm64-v8a", "armeabi-v7a" }
+    }
+
+    sourceSets.main.assets.srcDirs += "${cache}/assets"
+    androidResources { noCompress "onnx" }
+    packaging {
+        jniLibs {
+            useLegacyPackaging true
+            excludes += ["**/libsherpa-onnx-c-api.so", "**/libsherpa-onnx-cxx-api.so"]
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation files("${cache}/libs/sherpa-onnx.aar")
+    implementation "org.jetbrains.kotlin:kotlin-stdlib:2.0.21"
+}

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android only accepts a default assistant that names all three: session, recognition, supportsAssist. -->
+<voice-interaction-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:recognitionService="com.nyx.assistant.NyxRecognitionService"
+    android:sessionService="com.nyx.assistant.NyxSessionService"
+    android:settingsActivity="com.nyx.assistant.MainActivity"
+    android:supportsAssist="true"
+    android:supportsLaunchVoiceAssistFromKeyguard="true" />

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="NyxTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#1b1d21</item>
+        <item name="android:colorBackground">#1b1d21</item>
+        <item name="android:statusBarColor">#1b1d21</item>
+        <item name="android:navigationBarColor">#1b1d21</item>
+        <item name="android:textColorPrimary">#e6e6e6</item>
+        <item name="android:textColorSecondary">#9aa0a6</item>
+        <item name="android:colorAccent">#e0a43a</item>
+    </style>
+
+    <style name="NyxOverlayTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:backgroundDimAmount">0.45</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">#24272c</item>
+        <item name="android:windowAnimationStyle">@android:style/Animation.Dialog</item>
+        <item name="android:colorAccent">#e0a43a</item>
+    </style>
+</resources>

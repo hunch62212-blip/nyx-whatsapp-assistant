@@ -430,7 +430,7 @@ async function start() {
   });
 }
 
-startTracker();
+startTracker(handleVoice);
 startWelfare(() => currentSock, () => `${(process.env.OWNER_PHONE ?? "").replace(/\D/g, "")}@s.whatsapp.net`);
 startPaging(async (t) => {
   const jid = `${(process.env.OWNER_PHONE ?? "").replace(/\D/g, "")}@s.whatsapp.net`;
